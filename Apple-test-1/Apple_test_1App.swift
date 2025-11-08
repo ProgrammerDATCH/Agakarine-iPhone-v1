@@ -9,10 +9,10 @@ import SwiftUI
 import SwiftData
 
 @main
-struct Apple_test_1App: App {
+struct AgakarineApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            LoanEntry.self
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
